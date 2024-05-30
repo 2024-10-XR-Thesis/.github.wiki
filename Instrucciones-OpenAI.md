@@ -29,7 +29,8 @@ En caso de no contar con un API Key, o de no conocer una existente, siga los pas
 6. Copie y guarde la llave secreta un un lugar seguro
 
 ### Configurar las Credenciales para el Proyecto
-Al tener conocer sus credenciales, realice los siguientes pasos para configurarlas en su dispositivo
+Al tener conocer sus credenciales, realice los siguientes pasos para configurarlas en su computador
+> Nota: No es posible manejarlo en un computador Mac.
 1. Abra un explorador de archivos
 2. Vaya a su disco duro
 3. Entre a la carpeta Usuarios
