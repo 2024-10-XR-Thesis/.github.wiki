@@ -1,4 +1,4 @@
-Bienvenid@ a la wiki del proyecto _Nurturing Anya_. Aquí encontrarás el siguiente contenido:
+Bienvenid@ a la wiki del proyecto. Aquí encontrarás el siguiente contenido:
 
 ## Documentación
 - [Poster]() 
