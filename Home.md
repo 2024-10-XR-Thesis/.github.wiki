@@ -5,7 +5,7 @@ Bienvenid@ a la wiki del proyecto _Nurturing Anya_. Aquí encontrarás el siguie
 - [Documento final]()
 
 ## Instrucciones
-- [Amazon Polly](https://github.com/orgs/2024-10-XR-Thesis/.github/wiki/instrucciones-amazon-polly)
+- [Amazon Polly](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-Amazon-Polly)
 
 ## Otros enlaces
 - [Repositorios](https://github.com/orgs/2024-10-XR-Thesis/repositories)
