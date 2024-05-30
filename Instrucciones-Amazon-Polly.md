@@ -18,7 +18,9 @@ Una vez creada una cuenta personal en AWS:
 
 ### Configurar Credenciales en el Proyecto
 Una vez completado el paso a paso para crear su clave de acceso:
-1. En el proyecto, diríjase al archivo TextToSpeech.cs (C:\Assets\Scripts\TextToSpeech.cs), ubique la variable *credentials*
+1. En el proyecto, diríjase al archivo TextToSpeech.cs (\Assets\Scripts\TextToSpeech.cs), ubique la variable *credentials*
+
+   <img alt="codigo" width="700" src="https://github.com/2024-10-XR-Thesis/.github/assets/69609680/3b3aca91-8471-4474-bf39-a414d7614a80">
 
 2. Reemplace los valores marcados por comillas dobles por sus credenciales AWS
 3. Guarde los cambios realizados en el archivo
