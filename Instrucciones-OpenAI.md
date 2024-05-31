@@ -35,7 +35,8 @@ Al tener conocer sus credenciales, realice los siguientes pasos para configurarl
 2. Diríjase a la carpeta del proyecto
 3. Entre a la dirección \Library\PackageCache\com.srcnalt.openai-unity@f7f501c076\Runtime
 3. Abra el archivo Configuration
-![OpenAI](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/71c87aba-4592-4523-bc8d-39682cc0477d)
+![OpenAI](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/c70216aa-8d9b-4e57-94e2-981bccbce3d9)
+
 4. Remplace los valores marcados por comillas dobles con sus credenciales de OpenAI
 5. Guarde los cambios realizados en el archivo
 
