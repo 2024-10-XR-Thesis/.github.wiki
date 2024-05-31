@@ -37,12 +37,14 @@ Al tener conocer sus credenciales, realice los siguientes pasos para configurarl
 4. Ubique la carpeta de su usuario (Puede que deba habilitar la opción de ver documentos ocultos en sus sistema)
 5. Cree una carpeta con el nombre ".openai" (incluya el punto y todo el título en minúsculas)
 6. Dentro de la carpeta, cree un archivo .json con el título "auth.json"
+
    ```json
    {
     "api_key":"",
     "organization": ""
    }
    ```
+
 7. Dentro de las comillas dobles ponga los valores de sus credenciales
 
 ---
