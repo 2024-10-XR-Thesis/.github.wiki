@@ -32,20 +32,13 @@ En caso de no contar con un API Key, o de no conocer una existente, siga los pas
 Al tener conocer sus credenciales, realice los siguientes pasos para configurarlas en su computador
 > Nota: No es posible manejarlo en un computador Mac.
 1. Abra un explorador de archivos
-2. Vaya a su disco duro
-3. Entre a la carpeta Usuarios
-4. Ubique la carpeta de su usuario (Puede que deba habilitar la opción de ver documentos ocultos en sus sistema)
-5. Cree una carpeta con el nombre ".openai" (incluya el punto y todo el título en minúsculas)
-6. Dentro de la carpeta, cree un archivo .json con el título "auth.json"
+2. Diríjase a la carpeta del proyecto
+3. Entre a la dirección \Library\PackageCache\com.srcnalt.openai-unity@f7f501c076\Runtime
+3. Abra el archivo Configuration
+![OpenAI](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/71c87aba-4592-4523-bc8d-39682cc0477d)
+4. Remplace los valores marcados por comillas dobles con sus credenciales de OpenAI
+5. Guarde los cambios realizados en el archivo
 
-   ```json
-   {
-    "api_key":"",
-    "organization": ""
-   }
-   ```
-
-7. Dentro de las comillas dobles ponga los valores de sus credenciales
 
 ---
 Recuerde, si olvida realizar la configuración de estas credenciales en el proyecto no podrá hacer uso de los servicios de OpenAI por lo que el proyecto no podrá realizar peticiones y no se generarán las preguntas, no se calificaran respuestas y no se enunciará ningún texto.
