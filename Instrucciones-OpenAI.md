@@ -43,10 +43,10 @@ Al tener conocer sus credenciales, realice los siguientes pasos para configurarl
 
 6. Dentro de la carpeta, cree un archivo .json con el título "auth.json"
 
-```
+```json
 {
- "api_key":"",
- "organization": ""
+   "api_key":"",
+   "organization": ""
 }
 ```
 
