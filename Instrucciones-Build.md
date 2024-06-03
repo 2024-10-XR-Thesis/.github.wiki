@@ -29,13 +29,11 @@ En este menú será necesario verificar que no haya ningún issue que necesita s
 
 Con esto se corregirán todos los issues que necesitaban atención.
 
-5. Ingrese nuevamente a la sección File, Build settings y oorime el botón Build
+6. Ingrese nuevamente a la sección File, Build settings y oprima el botón Build
 
 ![image](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/e5c49de0-a8cc-4a5a-8586-d5b63624bc30)
 
-4. Verifique su correo electrónico (clic en el botón **Abrir correo**)
-5. Ingrese al correo que envía OpenAI y de clic en el botón **Verificar la dirección de correo electrónico**
-6. Ingrese los datos que le pide OpenAI
+7. Seleccione como ubicación la carpeta Builds creada en el primer paso. **Se recomienda antes de crear una nueva Build, borrar todos los archivos generados dentro de la carpeta Builds para evitar confusiones**
 
 ### Acceder a las Credenciales
 Una vez haya ingresado a su cuenta de OpenAI
