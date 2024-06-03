@@ -1,9 +1,23 @@
-Con el propósito de hacer peticiones al API de OpenAI se deben [configurar las credenciales](#Configurar-las-Credenciales-para-el-Proyecto) (API Key, Organization) de manera local. Siga el paso a paso para completar esta configuración.
+Antes de crear la build del proyecto debes verificar las siguientes configuraciones:
 
-### Crear cuenta OpenAI
-1. Ingrese al siguiente [link](https://auth.openai.com/authorize?issuer=auth0.openai.com&client_id=DRivsnm2Mu42T3KOpqdtwB3NYviHYzwD&audience=https%3A%2F%2Fapi.openai.com%2Fv1&redirect_uri=https%3A%2F%2Fplatform.openai.com%2Fauth%2Fcallback&device_id=f3a60bcb-def9-4174-82c0-a9a70750cc76&screen_hint=signup&max_age=0&scope=openid+profile+email+offline_access&response_type=code&response_mode=query&state=SWt5aG1kTldpU09zeE9JT0xGQUdxMFd6SENZWFFDVjg1SENjT0lOeHU3TQ%3D%3D&nonce=bVEzOVZGdXp0cFdsamtBVWhIYTBfMTFOUkV2b1JVSUh4Q1FmU1lTSGs0Zg%3D%3D&code_challenge=TyzOiaVuu_C1oiW_dfzJXagt6h9t7yGOB6Cwn8Mtd8U&code_challenge_method=S256&auth0Client=eyJuYW1lIjoiYXV0aDAtc3BhLWpzIiwidmVyc2lvbiI6IjEuMjEuMCJ9&flow=control)
-2. Digite su correo electrónico
-3. Ingrese una contraseña que cumpla con los parámetros sugeridos
+### Plataforma 
+1. Ingresa a la carpeta donde tienes 
+1. En el menú, la sección File ingresa a Build settings:
+![image](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/b4b451a5-dc7b-45f2-a9b3-481ab0071443)
+Las configuraciones en la ventana emergente deberían verse de la siguiente manera:
+![image](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/49e3f9b7-d918-4a95-997d-ff2f2ca66c2b)
+
+2. En el menú, la sección de Edit ingresa a Project settings:
+![image](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/c9e17cf9-c879-4b6c-bfd1-25321999c124)
+En el menú de la izquierda busca el apartado Project Validation:
+![image](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/1719ec48-cc84-4ed1-9ab2-7d87c58e370f)
+En este menú será necesario verificar que no haya ningún issue que necesita ser corregido, para esto se puede presionar el botón Fix All
+![image](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/bc8f7994-e995-4789-80bd-eb72defa26e4)
+Con esto se corregirán todos los issues que necesitaban atención.
+
+3. Ingrese nuevamente a la sección File, Build settings y oorime el botón Build
+![image](https://github.com/2024-10-XR-Thesis/.github/assets/69652025/e5c49de0-a8cc-4a5a-8586-d5b63624bc30)
+
 4. Verifique su correo electrónico (clic en el botón **Abrir correo**)
 5. Ingrese al correo que envía OpenAI y de clic en el botón **Verificar la dirección de correo electrónico**
 6. Ingrese los datos que le pide OpenAI
