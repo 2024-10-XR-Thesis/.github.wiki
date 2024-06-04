@@ -54,7 +54,5 @@ Al tener conocer sus credenciales, realice los siguientes pasos para configurarl
 
 
 ---
-Recuerde, si olvida realizar la configuración de estas credenciales en el proyecto no podrá hacer uso de los servicios de OpenAI por lo que el juego no podrá realizar peticiones y no se generarán las preguntas, no se calificarán respuestas y no se enunciará ningún texto.
-
-
+Recuerde, si olvida realizar la configuración de estas credenciales en el proyecto no podrá hacer uso de los servicios de OpenAI por lo que el dispositivo no podrá realizar peticiones y no se generarán las preguntas, no se calificarán respuestas y no se enunciará ningún texto.
 
