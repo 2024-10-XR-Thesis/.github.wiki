@@ -4,7 +4,7 @@ Para poder hacer uso del servicio de detección de objetos de Eden AI, es necesa
 1. Ingresar al siguiente [link](https://www.edenai.co/).
 2. Dar click en el botón que dice _Sign in_
 3. Dar clicn en el botón que dice _Sign up_
-4. Crear cuenta
+4. Crear cuenta siguiendo los pasos indicados
 
 ### Obtener credenciales
 1. Iniciar sesión con la cuenta creada.
@@ -20,7 +20,6 @@ Para poder hacer uso del servicio de detección de objetos de Eden AI, es necesa
    "api_key": ""
 }
 ```
-> Nota: Eden AI le regala $1 USD para hacer peticiones de manera gratuita, úselos adecuadamente.
 
 <hr>
 
