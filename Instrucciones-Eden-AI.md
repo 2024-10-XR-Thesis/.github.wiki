@@ -3,8 +3,8 @@ Para poder hacer uso del servicio de detección de objetos de Eden AI, es necesa
 ### Crear cuenta en Eden AI
 1. Ingresar al siguiente [link](https://www.edenai.co/).
 2. Dar click en el botón que dice _Sign in_
-3. Dar clicn en el botón que dice _Sign up_
-4. Crear cuenta siguiendo los pasos indicados
+3. Dar click en el botón que dice _Sign up_
+4. Crear una cuenta siguiendo los pasos indicados
 
 ### Obtener credenciales
 1. Iniciar sesión con la cuenta creada.
