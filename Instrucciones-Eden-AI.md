@@ -8,7 +8,7 @@ Para poder hacer uso del servicio de detección de objetos de Eden AI, es necesa
 
 ### Obtener credenciales
 1. Iniciar sesión con la cuenta creada.
-2. Dar click en el botón para copiar la api key <img alt="boton copiar" height="15" src="https://github.com/2024-10-XR-Thesis/.github/assets/69609680/8093bcea-a711-47da-9acd-8bb5afa403dd">
+2. Dar click en el botón <img alt="boton copiar" height="15" src="https://github.com/2024-10-XR-Thesis/.github/assets/69609680/8093bcea-a711-47da-9acd-8bb5afa403dd"> para copiar las credenciales
 
 <img alt="eden ai" width="800" src="https://github.com/2024-10-XR-Thesis/.github/assets/69609680/14e7eeb5-e362-41eb-8a52-92765731cba5">
 
