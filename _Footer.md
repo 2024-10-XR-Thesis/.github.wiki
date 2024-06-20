@@ -1,4 +1,5 @@
 <p align="center">
-<img height="50" alt="anya" src="https://github.com/2024-10-XR-Thesis/.github/assets/69609680/e3b16c7d-e332-41da-a211-db04c8e305a4">
+<img height="50" alt="anya" src="https://github.com/2024-10-XR-Thesis/.github/assets/69609680/480555e4-2d6c-44b2-83f0-9f60d4843f72">
 </p>
+
 
