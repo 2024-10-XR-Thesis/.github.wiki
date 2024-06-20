@@ -1,7 +1,7 @@
 Bienvenid@ a la wiki del proyecto. Aquí encontrarás el siguiente contenido:
 
 ## Documentación
-- [Poster](https://drive.google.com/file/d/1VMq3DRa748me_ZhpZs8uYzF7WnyvuLkk/view?usp=drive_link) 
+- [Poster](https://drive.google.com/file/d/12ArB8raGz66hk-V8Utka8qAeQ76B-pcp/view?usp=drive_link) 
 - [Documento final]()
 - [Video demo](https://youtu.be/FOOFyzA17qE)
 
