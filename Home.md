@@ -11,5 +11,5 @@ Bienvenid@ a la wiki del proyecto. Aquí encontrarás el siguiente contenido:
 - [Eden AI](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-Eden-AI)
 - [OpenAI](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-OpenAI)
 
-## Otros enlaces
+## Otros
 - [Repositorios](https://github.com/orgs/2024-10-XR-Thesis/repositories)
