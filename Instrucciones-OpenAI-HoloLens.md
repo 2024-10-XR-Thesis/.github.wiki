@@ -39,7 +39,7 @@ Al tener conocer sus credenciales, realice los siguientes pasos para configurarl
 
 3. Abra el archivo Configuration
 
-<img src="https://github.com/2024-10-XR-Thesis/.github/assets/69652025/c70216aa-8d9b-4e57-94e2-981bccbce3d9" alt="configuration" width="600">
+<img src="https://github.com/2024-10-XR-Thesis/.github/assets/69652025/c70216aa-8d9b-4e57-94e2-981bccbce3d9" alt="configuration" width="800">
 
 4. Remplace los valores marcados por comillas dobles con su API Key creada y su Organization ID
 
