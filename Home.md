@@ -7,8 +7,8 @@ Bienvenid@ a la wiki del proyecto. Aquí encontrarás el siguiente contenido:
 
 ## Instrucciones
 - [Amazon Polly](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-Amazon-Polly)
-- [Build HoloLens2](https://github.com/2024-10-XR-Thesis/.github/wiki/Build-HoloLens2)
-- [Depuración](https://github.com/2024-10-XR-Thesis/.github/wiki/Depuración)
+- [Build HoloLens 2](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-Build-HoloLens-2)
+- [Depuración](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-Depuración)
 - [Eden AI](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-Eden-AI)
 - [OpenAI](https://github.com/2024-10-XR-Thesis/.github/wiki/Instrucciones-OpenAI)
 
