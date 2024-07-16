@@ -2,7 +2,7 @@ Bienvenid@ a la wiki del proyecto. Aquí encontrarás el siguiente contenido:
 
 ## Documentación
 - [Documento final]()
-- [Poster](https://drive.google.com/file/d/1p6LdEeW76qXjfywH_MAdYOpwpmD-abxy/view?usp=drive_link) 
+- [Poster](https://raw.githubusercontent.com/2024-10-XR-Thesis/.github/main/assets/poster.jpg) 
 - [Video demo](https://youtu.be/FOOFyzA17qE)
 
 ## Instrucciones
